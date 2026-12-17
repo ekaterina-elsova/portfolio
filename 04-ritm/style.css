@@ -1,0 +1,134 @@
+@font-face{font-family:M;src:url(Manrope.ttf);font-weight:200 800}
+@font-face{font-family:oswald;src:url(oswald.ttf);font-weight:100 900}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body,h1,h2,h3,p,figure{margin:0}
+body{font:500 16px/1.5 M,sans-serif}
+a,button{color:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation}
+button,input,textarea,select{font:inherit}
+button{border:none;background:none;padding:0}
+img{display:block;width:100%;object-fit:cover}
+dialog{color:inherit;border:none;max-width:94vw;max-height:92svh}
+dialog::backdrop{background:#12132196}
+body:has(dialog[open]){overflow:hidden}
+:focus-visible{outline:3px solid #e78339;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+:root{--red:#ff532b;--fog:#f3f2ec;--edge:5vw}
+
+body{background:#121212;color:var(--fog);font-weight:650}
+
+header,footer,nav,.brand,.poster,.copy a,#coach,#dates,.slot{display:flex;align-items:center}
+
+header,footer,.slot{justify-content:space-between}
+
+header,footer{padding:22px var(--edge)}
+
+.brand{font:700 40px/1 oswald;transform:skew(-12deg);letter-spacing:-.04em}
+
+.brand i,.stripes{background:repeating-linear-gradient(90deg,var(--red) 0 23%,transparent 23% 33.333%);width:44px;height:34px;margin:6px 6px 0 0}
+
+nav{gap:3vw;font-size:15px}
+
+nav a:hover,footer a:hover{color:var(--red)}
+
+.action,.copy a,.slot button{padding:15px 25px;background:var(--red);color:#110f0d;font-weight:850}
+
+.action:hover,.copy a:hover{background:white}
+
+.poster{position:relative;isolation:isolate;min-height:max(610px,calc(100svh - 98px));padding:4vw var(--edge) 5vw;overflow:hidden}
+
+.photo{position:absolute;inset:0 0 0 43%;background:url('../assets/atlas.png') 0 100%/200% 200%;clip-path:polygon(15% 0,100% 0,100% 100%,0 100%);filter:grayscale(1) contrast(1.13);z-index:-1}
+
+.copy p{display:flex;align-items:center;gap:14px;font-size:clamp(16px,1.4vw,25px)}
+
+.copy p:before{content:'';width:48px;height:4px;background:var(--red)}
+
+h1,h2,#options button,.slot b{font:700 9.5vw/.99 oswald;letter-spacing:-.047em;text-transform:uppercase}
+
+h1{transform:skew(-7deg);margin:2.2vw 0 3.3vw 1.5vw}
+
+em{font-style:normal;color:var(--red)}
+
+.copy a{width:fit-content;gap:44px;padding:17px 26px}
+.copy span{font-size:23px}
+
+.stripes{position:absolute;bottom:-1px;right:4%;height:14vw;width:16vw;transform:skew(-18deg);margin:0}
+
+#coach,#program,#week{padding:7vw var(--edge)}
+
+h2{font-size:clamp(46px,6.6vw,120px);line-height:1.04}
+
+#coach{background:var(--fog);color:#151515;gap:8vw}
+
+#coach img{width:38%;height:42vw;object-position:50% 30%}
+
+#coach p,#week p,figcaption p{max-width:44ch;font-size:clamp(16px,1.38vw,24px);margin-top:24px;line-height:1.65}
+
+.picker{display:grid;grid-template-columns:42% 1fr;gap:6vw;margin-top:55px}
+
+#options button{display:block;width:100%;text-align:left;border-top:2px solid #505050;padding:30px 0;font-size:3.7vw;line-height:1.15}
+
+#options [aria-pressed=true],#pick{color:var(--red)}
+
+#options [aria-pressed=true]:after{content:' ↘';font:600 .85em M}
+
+figure img{height:27vw;filter:grayscale(1);object-position:50% 41%}
+
+#pick{display:inline-block;margin-top:24px;font-weight:800;border-bottom:1px solid}
+
+#week{background:var(--red);color:#121212}
+
+#dates{gap:10px;margin:35px 0}
+
+#dates button,.slot button{border:2px solid #141414;font-weight:800;padding:12px 20px}
+
+#dates [aria-pressed=true],.slot button:hover{background:#121212;color:white}
+
+.slot{border-top:2px solid;padding:24px 0;gap:24px}
+.slot b{font-size:clamp(30px,4vw,72px)}
+
+.slot div{flex:1;font-size:clamp(17px,2vw,32px);font-weight:800}
+
+small{display:block;font:600 14px M;margin-top:12px}
+
+@media(min-aspect-ratio:17/10){.poster{min-height:53vw}
+}
+
+@media(max-width:850px){nav{display:none}
+.poster{min-height:0;padding:8vw 5vw}
+.photo{left:37%}
+.copy a{font-size:14px;padding:12px;gap:18px}
+#coach img{height:60vw}
+.picker{grid-template-columns:1fr}
+#options button{font-size:6vw;padding:16px 0}
+figure img{height:52vw}
+}
+
+@media(max-width:620px){.brand{font-size:29px}
+.brand i{height:25px;width:33px}
+.action{font-size:13px;padding:12px}
+header{padding:16px 5vw}
+.poster{align-items:flex-end;min-height:660px;height:calc(100svh - 76px);max-height:850px;padding-bottom:38px}
+.photo{inset:0 0 auto;height:100vw;clip-path:none;mask-image:linear-gradient(black 36%,transparent 100%)}
+h1{font-size:15.8vw;margin:22px 0 28px 4vw}
+.copy p{text-shadow:0 2px 6px black}
+.stripes{height:20vw;width:19vw}
+#coach,#week,#program{padding:64px 5vw}
+#coach{flex-direction:column-reverse;align-items:stretch}
+#coach img{width:100%;height:76vw}
+.picker{margin-top:32px}
+#options button{font-size:7vw}
+#dates button{font-size:14px;padding:12px 8px;flex:1}
+.slot{flex-wrap:wrap;gap:12px}
+.slot button{width:100%}
+}
+
+.poster{height:max(610px,calc(100svh - 98px),52vw)}
+.photo{background:none;overflow:hidden}
+@media(max-width:850px){.poster{height:65vw}}
+@media(max-width:620px){.poster{height:calc(100svh - 76px)}.photo{height:min(108vw,450px);background:none}}
+
+
+.photo:after{content:"";position:absolute;height:100%;aspect-ratio:1.5;top:0;left:54%;transform:translateX(-50%);background:url(../assets/atlas.png) left bottom/200% 200% no-repeat}
+@media(max-width:620px){.photo:after{left:50%}}
+

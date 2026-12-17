@@ -1,0 +1,120 @@
+@font-face{font-family:M;src:url(Manrope.ttf);font-weight:200 800}
+@font-face{font-family:lobster;src:url(lobster.ttf);font-weight:100 900}
+@font-face{font-family:unbounded;src:url(unbounded.ttf);font-weight:100 900}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body,h1,h2,h3,p,figure{margin:0}
+body{font:500 16px/1.5 M,sans-serif}
+a,button{color:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation}
+button,input,textarea,select{font:inherit}
+button{border:none;background:none;padding:0}
+img{display:block;width:100%;object-fit:cover}
+dialog{color:inherit;border:none;max-width:94vw;max-height:92svh}
+dialog::backdrop{background:#12132196}
+body:has(dialog[open]){overflow:hidden}
+:focus-visible{outline:3px solid #e78339;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+:root{--blue:#193aab;--milk:#fff5db;--sun:#ffbf40;--pad:6vw}
+
+body{background:var(--milk);color:var(--blue)}
+
+header,nav,.intro,.band,#food,#cafe,.row,#tabs,.qty{display:flex;align-items:center}
+
+header,.band,.row,#food,.intro{justify-content:space-between}
+
+header{margin:0 var(--pad);height:94px;border-bottom:2px solid;font-weight:800}
+
+.brand,h2{font:400 56px/1 lobster}
+
+nav{gap:45px}
+nav a:hover,#cafe a:hover{text-decoration:underline}
+
+#order,#tabs button{border:2px solid;border-radius:35px;padding:10px 22px}
+
+#order:hover,#tabs [aria-pressed=true]{background:var(--blue);color:var(--milk);border-color:var(--blue)}
+
+.intro{padding:4vw var(--pad) 5vw;text-align:center;gap:4vw}
+
+.intro>div{flex:1}
+
+.cup{width:clamp(96px,10vw,155px);transform:rotate(-10deg)}
+
+h1{font:850 clamp(52px,6.1vw,125px)/1.07 unbounded;letter-spacing:-.065em;margin:12px 0 24px}
+
+.intro p,#cafe p{font-size:clamp(17px,1.42vw,25px);font-weight:650;margin-bottom:32px}
+
+.btn{display:inline-flex;align-items:center;gap:32px;padding:16px 30px;background:var(--sun);color:#152f87;border-radius:40px;border:2px solid var(--blue);font:700 16px unbounded;box-shadow:0 5px var(--blue);transition:.18s}
+
+.btn:hover{transform:translateY(3px);box-shadow:0 2px var(--blue)}
+
+figure{width:43vw;position:relative}
+
+figure img{height:clamp(560px,46vw,880px);border-radius:50% 50% 8px 8px;border:3px solid}
+
+.seal{position:absolute;bottom:8%;left:-10%;width:clamp(140px,13vw,230px);aspect-ratio:1;border-radius:50%;border:3px dashed;outline:6px solid var(--sun);background:var(--sun);display:grid;align-content:center;transform:rotate(-12deg);font:400 clamp(26px,2.4vw,48px)/1.02 lobster}
+
+.seal span{font:700 26px M}
+
+.band,#cafe{background:var(--blue);color:var(--milk)}
+
+.band{padding:20px var(--pad);font:600 1.48vw unbounded}
+.band b{color:var(--sun);font-size:2em}
+
+#food{padding:8vw var(--pad);gap:6vw}
+#food>div{flex:1}
+#food img{width:36%;aspect-ratio:.77;border-radius:48%}
+
+h2{font-size:clamp(50px,6vw,120px)}
+
+#tabs{margin:28px 0;gap:8px;font-weight:750}
+
+.row{border-top:1px solid;padding:19px 0;gap:12px}
+.row p{flex:1;font-size:19px;font-weight:800}
+.row small{display:block;font:500 14px M;margin-top:5px}
+
+.row button{width:42px;height:42px;border:1px solid;border-radius:50%;font-size:24px}
+.row button:hover{background:var(--sun)}
+
+#cafe img{width:50%;height:100%;min-height:570px;align-self:stretch;object-fit:cover}
+
+#cafe div{padding:5vw var(--pad)}
+#cafe p{margin:30px 0;max-width:34ch}
+#cafe a{display:block;margin-top:36px;color:var(--sun)}
+
+dialog{background:var(--milk);padding:30px;border-radius:24px;width:500px}
+dialog h2{font-size:44px;margin:12px 0 30px}
+#close{float:right;font-size:32px;width:48px}
+#total{font-weight:800;font-size:21px;margin:16px 0 28px}
+.qty{gap:10px}
+
+@media(max-width:850px){.intro{flex-direction:column;padding:38px 5vw}
+.intro h1{font-size:10vw}
+figure{width:85vw;margin-top:30px}
+figure img{height:85vw}
+.seal{left:-3%}
+.band{flex-wrap:wrap;font-size:16px;justify-content:center;gap:12px}
+.band b{font-size:18px}
+#food img{display:none}
+#food{padding:65px 5vw}
+#cafe{flex-direction:column}
+#cafe img{width:100%;min-height:0;height:65vw}
+#cafe div{padding:44px 6vw}
+nav{gap:20px}
+header{height:78px}
+.brand{font-size:42px}
+}
+
+@media(max-width:580px){nav a+a{display:none}
+header{font-size:14px}
+#order,#tabs button{padding:10px 12px}
+.row p{font-size:16px}
+.row{gap:8px}
+#tabs{font-size:14px}
+dialog{padding:18px}
+.band{display:grid;text-align:center}
+.band b{display:none}
+.seal{width:110px;font-size:22px}
+}
+
+h1{letter-spacing:-.044em;word-spacing:.07em}
+

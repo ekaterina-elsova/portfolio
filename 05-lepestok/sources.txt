@@ -1,0 +1,6 @@
+6.jpg https://images.unsplash.com/photo-1526047932273-341f2a7631f9
+7.jpg https://images.unsplash.com/photo-1561181286-d3fee7d55364
+9.jpg https://images.unsplash.com/photo-1487530811176-3780de880c2d
+12.jpg https://images.unsplash.com/photo-1563241527-3004b7be0ffd
+https://github.com/google/fonts/tree/main/ofl/manrope
+https://github.com/google/fonts/tree/main/ofl/cormorantgaramond

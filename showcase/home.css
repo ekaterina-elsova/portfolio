@@ -1,0 +1,53 @@
+@font-face{font-family:Manrope;src:url(../03-pulse/Manrope.ttf);font-weight:200 800;font-display:swap}
+*{box-sizing:border-box}
+:root{--accent:#5147ef;--muted:#595c69;--line:#dedee4}
+html{scroll-behavior:smooth}
+body{margin:auto;width:min(90%,1500px);font:550 16px/1.5 Manrope,Arial,sans-serif;background:#fafafa;color:#15151b}
+a{color:inherit;text-decoration:none}
+button{color:inherit;font:inherit;border:0;background:none;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,p{margin:0}
+header,nav,.brand,.github,.intro,[role=group],button,.title,footer{display:flex;align-items:center}
+[hidden]{display:none}
+header,.intro,footer{justify-content:space-between}
+header{height:104px;border-bottom:1px solid var(--line);font-weight:700}
+.brand{font-size:19px;line-height:1.35;letter-spacing:-.035em;gap:14px;font-weight:800}
+.brand small{display:block;color:var(--muted);font-size:14px;letter-spacing:0;font-weight:550;margin-top:3px}
+nav{gap:36px}
+.github{gap:10px;border:1px solid #cccdd3;padding:10px 19px;border-radius:28px}
+.github svg{width:18px}
+nav a:hover,footer a:hover,.work:hover h2{color:var(--accent)}
+.intro{margin:clamp(50px,5vw,86px) 0 clamp(32px,3vw,54px);gap:24px;flex-wrap:wrap}
+h1{font-size:clamp(44px,5.25vw,92px);letter-spacing:-.052em;word-spacing:.04em;font-weight:750;line-height:1.1}
+sup{font-size:.34em;vertical-align:top;display:inline-block;margin:.27em 0 0 .45em;color:var(--accent);letter-spacing:-.04em}
+[role=group]{background:#eaeaf0;border-radius:40px;padding:4px}
+button{gap:8px;justify-content:center;border-radius:30px;font-weight:700;font-size:14px;padding:12px 19px;color:var(--muted)}
+button[aria-pressed=true]{background:#1b1b22;color:white}
+button[aria-pressed=false]:hover{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,5vw,88px) 2.2vw}
+.work{display:block;border-radius:18px}
+.stage{display:flex;align-items:center;justify-content:center;gap:4%;aspect-ratio:1.54;position:relative;border-radius:18px;background:var(--tint);overflow:hidden;isolation:isolate}
+.stage:before{content:'';position:absolute;inset:0;background:linear-gradient(130deg,#ffffff47,transparent 65%,#21153210);z-index:-1}
+.stage img{display:block;box-shadow:0 12px 26px #1a11252b,0 2px 6px #211b301c;transition:scale .35s ease}
+.desktop{width:84%;border-radius:8px}
+.stage .mobile{display:none;width:24.7%;border:clamp(2px,.27vw,5px) solid #24232a;border-radius:2.1vw}
+.phones .desktop{display:none}
+.phones .mobile{display:block}
+.phones .m2{transform:translateY(-5%)}
+.phones .m1,.phones .m3{transform:translateY(5%)}
+.work:hover .stage img{scale:1.035}
+.title{gap:16px;margin:20px 0 8px}
+h2{font-size:clamp(30px,2.65vw,44px);line-height:1.15;letter-spacing:-.05em}
+.title span{font-size:14px;color:var(--muted);border-left:1px solid #c2c3cb;padding-left:16px}
+.title svg{width:28px;height:28px;margin-left:auto;transition:transform .25s}
+.work:hover svg{transform:translate(3px,-3px);color:var(--accent)}
+p{color:var(--muted);max-width:54ch;font-size:clamp(16px,1.2vw,20px);line-height:1.6}
+#about{align-self:start;padding:4vw;background:#ececfb;border-radius:18px;scroll-margin:32px}
+#about p{margin:22px 0;color:#36364c}
+#about a{display:inline-block;margin-top:10px;color:#4035cc;font-weight:750;border-bottom:1px solid}
+footer{border-top:1px solid var(--line);padding:36px 0;margin-top:7vw;font-size:15px}
+@media(max-width:980px){.intro{margin-top:42px}.title{gap:10px}.title span{padding-left:10px;font-size:13px}.title svg{width:21px}.stage{border-radius:12px}.desktop{border-radius:5px}}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.stage .mobile{border-radius:3.5vw;border-width:.6vw}.intro{margin:36px 0 24px;gap:21px}h1{font-size:8.25vw}header{height:83px}.brand{font-size:16px;gap:9px}.brand small{font-size:12px}.brand img{width:38px;height:38px}nav{gap:16px;font-size:14px}.github{padding:9px 13px;gap:6px}#about{padding:30px 24px}.title{margin-top:15px}#about p{margin:14px 0}footer{margin-top:48px}}
+@media(max-width:540px){nav a:first-child{display:none}[role=group]{width:100%}button{flex:1;padding:11px 6px}h2{font-size:28px}.title span{font-size:12px}p{font-size:15px}.title{gap:8px}.title span{padding-left:8px}.title svg{flex-shrink:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

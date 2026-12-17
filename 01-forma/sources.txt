@@ -1,0 +1,16 @@
+Форма. Авторский концепт сайта для портфолио веб-разработчика.
+Названия, метраж и тарифы условные. Фотографии иллюстрируют интерфейс и не подтверждают авторство интерьеров.
+
+Фотографии Unsplash
+room0.jpg  https://images.unsplash.com/photo-1618221195710-dd6b41faaea6
+room1.jpg  https://images.unsplash.com/photo-1600210492486-724fe5c67fb0
+room2.jpg  https://images.unsplash.com/photo-1600607687920-4e2a09cf159d
+room3.jpg  https://images.unsplash.com/photo-1600210491892-03d54c0aaf87
+room4.jpg  https://images.unsplash.com/photo-1600210492493-0946911123ea
+room5.jpg  https://images.unsplash.com/photo-1617806118233-18e1de247200
+room6.jpg  https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a
+https://unsplash.com/license
+
+Шрифт Manrope
+https://github.com/google/fonts/tree/main/ofl/manrope
+Лицензия в assets/OFL.txt
